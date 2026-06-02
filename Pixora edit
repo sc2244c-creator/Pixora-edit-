@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixora Edits</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0b0b0b;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px;
+    }
+
+    .logo {
+      font-size: 42px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .subtitle {
+      color: #aaa;
+      margin-top: 10px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .card {
+      background: #141414;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    video, img {
+      width: 100%;
+      display: block;
+    }
+
+    .contact {
+      margin: 40px 0;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      background: linear-gradient(45deg, #3a86ff, #00c6ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    footer {
+      margin: 20px;
+      color: #666;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PIXORA EDITS</div>
+  <div class="subtitle">Professional Video & Photo Editing</div>
+</header>
+
+<section class="gallery">
+
+  <!-- VIDEO -->
+  <div class="card">
+    <video controls>
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- IMAGE -->
+  <div class="card">
+    <img src="photo1.jpg">
+  </div>
+
+  <!-- ADD MORE LIKE THIS -->
+  <div class="card">
+    <video controls>
+      <source src="video2.mp4" type="video/mp4">
+    </video>
+  </div>
+
+</section>
+
+<div class="contact">
+  <a class="btn" href="https://wa.me/91XXXXXXXXXX">Hire Me</a>
+</div>
+
+<footer>
+  © 2026 Pixora Edits
+</footer>
+
+</body>
+</html>
